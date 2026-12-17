@@ -6,7 +6,7 @@
   "sdk": "^1.0.0",
   "id": "osd_fonts",
   "name": "OSD Fonts",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "summary": "Choose the typefaces of the OSD: the flight controller's overlay (Betaflight / INAV) and the goggles' own readouts; hide some of DJI's own OSD elements.",
   "description": "Two independent parts. The overlay a Betaflight or INAV flight shows is drawn by the goggles from four bitmap font atlases (MxDisplayPortBF/INAV HD/Auto): the mod serves finished atlases in their place, one choice per flight controller: Betaflight's MAX7456 fonts (betaflight, clarity, default, bold, digital, large, vision), INAV's HD character set or a hyperlegible typeface, each with that flight controller's own symbols, or your own font sheet (.png, .mcm) or TTF, converted in the app. Colour is kept. dji serves nothing and leaves DJI's own atlases. The goggles' own OSD text (the voltage, battery, timer and bitrate readouts) is drawn from four font faces: the mod serves their glyphs from an atlas - INAV's 24x36 set, Atkinson Hyperlegible or your own font - with DJI's spacing, and DJI's icons stay. Elements of DJI's own OSD can be hidden one by one (for now the aircraft battery readout, which duplicates the flight controller's): drawn fully transparent, not removed, and shown again when the setting is turned off. The rest of the UI is not touched, and nothing is written to disk, so switching back to DJI's is exact.",
   "license": "AGPL-3.0-or-later",
